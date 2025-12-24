@@ -1,0 +1,9 @@
+name_list=["amir","Reza","ali","Sara"]
+
+def lower_name(a):
+    filter_list=[]
+    for i in a:
+        if i[0].islower():
+            filter_list.append(i)
+    return filter_list
+print(lower_name(name_list))
